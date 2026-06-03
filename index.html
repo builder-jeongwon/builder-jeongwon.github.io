@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JW — 이동 안내</title>
+
+  <link rel="stylesheet" href="https://unpkg.com/xp.css">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <style>
+    body {
+      margin: 0;
+      background: #008080;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: "Tahoma", sans-serif;
+    }
+
+    .window {
+      width: 420px;
+      max-width: 90%;
+    }
+
+    .content {
+      text-align: center;
+      padding: 24px;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    p {
+      line-height: 1.7;
+      margin: 14px 0;
+    }
+
+    .actions {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="window">
+    <div class="title-bar">
+      <div class="title-bar-text">
+        사이트 이동 안내
+      </div>
+
+      <div class="title-bar-controls">
+        <button aria-label="Close" onclick="history.back()"></button>
+      </div>
+    </div>
+
+    <div class="window-body content">
+      <h1>🔔 다른 사이트로 접속해 주세요.</h1>
+
+      <p>
+        이 사이트가 아닌 따른 사이트로 변경되었습니다.<br>
+        이 사이트는 탐험 메뉴로 전환됩니다.
+      </p>
+
+      <p>
+        <b>JW-feed.com</b>
+      </p>
+
+      <div class="actions">
+        <a href="https://JW-feed.com">
+          <button>사이트로 이동</button>
+        </a>
+
+        <button onclick="location.reload()">
+          새로고침
+        </button>
+      </div>
+
+      <div class="footer">
+        Developer - Jeongwon Park
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
